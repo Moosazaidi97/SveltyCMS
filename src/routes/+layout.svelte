@@ -18,8 +18,9 @@ This layout initializes the most critical global states (i18n, Theme, Settings).
 -->
 
 <script lang="ts">
-// Selected theme
+// Global styles: theme tokens (app.css) + native design system (PR #404)
 import "../app.css";
+import "../themes/sveltycms-design-system.css";
 // Register Iconify custom element globally
 import "iconify-icon";
 

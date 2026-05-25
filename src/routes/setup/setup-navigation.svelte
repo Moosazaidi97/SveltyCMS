@@ -31,7 +31,7 @@ Features:
 	} = $props();
 </script>
 
-<div class="flex flex-col border-t border-slate-200 dark:text-white">
+<div class="flex flex-col dark:text-white">
 	{#if isSeeding}
 		<div class="bg-surface-100 h-1.5 w-full overflow-hidden dark:bg-surface-700">
 			<div
@@ -56,7 +56,7 @@ Features:
 				<SystemTooltip title={button_previous()}>
 					<button
 						onclick={() => onprev()}
-						class="preset-filled-tertiary-500 btn dark:preset-filled-primary-500 flex items-center gap-1"
+						class="setup-btn-nav preset-filled-tertiary-500 btn dark:preset-filled-primary-500 flex items-center gap-1"
 						aria-label={button_previous?.() || 'Go to previous step'}
 					>
 						<iconify-icon icon="mdi:arrow-left-bold" class="h-5 w-5"></iconify-icon>
@@ -80,7 +80,7 @@ Features:
 						onclick={() => onnext()}
 						disabled={!canProceed || isLoading}
 						aria-disabled={!canProceed || isLoading}
-						class="preset-filled-tertiary-500 btn transition-all dark:preset-filled-primary-500 {canProceed
+						class="setup-btn-nav preset-filled-tertiary-500 btn transition-all dark:preset-filled-primary-500 {canProceed
 							? ''
 							: 'cursor-not-allowed opacity-60'} flex items-center gap-1"
 						aria-label={button_next?.() || 'Go to next step'}
@@ -103,7 +103,7 @@ Features:
 						}}
 						disabled={isLoading}
 						aria-disabled={isLoading}
-						class="preset-filled-tertiary-500 btn transition-all dark:preset-filled-primary-500 {isLoading
+						class="setup-btn-nav preset-filled-tertiary-500 btn transition-all dark:preset-filled-primary-500 {isLoading
 							? 'cursor-not-allowed opacity-60'
 							: ''} flex items-center gap-1"
 						aria-label={button_complete?.() || 'Complete setup'}

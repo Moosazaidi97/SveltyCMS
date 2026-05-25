@@ -874,7 +874,7 @@ moduleMock("@utils/error-handling", () => ({
 // "widgets.Input is undefined" when reconciling .compiledCollections schemas.
 // ============================================================================
 
-const { CORE_WIDGETS, CUSTOM_WIDGETS } = require("./widget-constants");
+const { CORE_WIDGETS, CUSTOM_WIDGETS } = require("./widget-constants.ts");
 
 const createWidgetFactory = (name: string, type: "core" | "custom" = "core") => {
   const fn = (config: any) => ({

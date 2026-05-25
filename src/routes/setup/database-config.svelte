@@ -306,9 +306,9 @@ Provides DB type, host, port, name, user, password inputs, validation display, t
 	});
 </script>
 
-<div class="fade-in">
+<div class="fade-in setup-form-card ">
 	<div class="mb-4 sm:mb-6">
-		<p class="text-center md:text-left text-sm text-tertiary-500 dark:text-primary-500 sm:text-base">{setup_database_intro()}</p>
+		<p class="text-center md:text-left text-sm font-medium text-tertiary-500 dark:text-primary-500 sm:text-base leading-relaxed">{setup_database_intro()}</p>
 	</div>
 
 	<!-- MongoDB Atlas Helper Message -->
@@ -384,7 +384,7 @@ Provides DB type, host, port, name, user, password inputs, validation display, t
 					</SystemTooltip>
 				</label>
 
-				<select id="db-type" bind:value={dbConfig.type} onchange={handleTypeChange} class="input w-full rounded border dark:border-surface-600">
+				<select id="db-type" bind:value={dbConfig.type} onchange={handleTypeChange} class="input w-full  rounded border dark:border-surface-600">
 					<option value="mongodb">MongoDB (localhost/Docker)</option>
 					<option value="mongodb+srv">MongoDB Atlas (SRV)</option>
 					<option value="mariadb">MariaDB (via Drizzle)</option>
@@ -642,7 +642,7 @@ Provides DB type, host, port, name, user, password inputs, validation display, t
 		<div class="mb-4">
 			<button
 				type="button"
-				class="flex items-center gap-2 text-sm font-semibold text-slate-500 dark:text-primary-400 hover:text-tertiary-500 transition-colors"
+				class="setup-advanced-toggle flex items-center gap-2 text-sm font-semibold transition-colors hover:opacity-80"
 				onclick={() => (showAdvanced = !showAdvanced)}
 			>
 				<iconify-icon icon={showAdvanced ? 'mdi:chevron-up' : 'mdi:chevron-down'} width="18"></iconify-icon>

@@ -1,0 +1,265 @@
+/**
+ * @file src/routes/setup/setup-wizard.css
+ * Setup wizard visual parity (reference screenshot).
+ */
+
+.setup-wizard {
+  --setup-blue: #007bff;
+  --setup-blue-hover: #0069d9;
+  --setup-red: #eb0000;
+  --setup-brand-green: #5fd317;
+  --setup-orange: #f97316;
+  --setup-page-bg: #ffffff;
+  --setup-panel-bg: #f3f4f6;
+  --setup-border: #e5e7eb;
+  --setup-input-border: #212529;
+  --setup-text: #111827;
+  --setup-text-muted: #6b7280;
+  --setup-card-radius: 0.75rem;
+  --setup-input-radius: 0.25rem;
+  --setup-btn-radius: 0.375rem;
+  --setup-font: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+  background-color: var(--setup-page-bg) !important;
+  color: var(--setup-text);
+  font-family: var(--setup-font);
+}
+
+.setup-wizard * {
+  font-family: inherit;
+}
+
+/* Brand row: single line, no wrap break */
+.setup-wizard .setup-brand-row h1,
+.setup-wizard .setup-brand-row a {
+  white-space: nowrap;
+}
+
+.setup-wizard .setup-brand-row .text-primary-500 {
+  color: var(--setup-brand-green) !important;
+}
+
+.setup-wizard .setup-brand-row .text-black {
+  color: #000000 !important;
+}
+
+/* Version v.0.0.8 — green text, no pill background */
+.setup-wizard .setup-version-wrap a {
+  display: inline-flex !important;
+  align-items: center;
+  padding: 0 !important;
+  border: none !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+  color: var(--setup-brand-green) !important;
+  font-size: 0.875rem !important;
+  font-weight: 600 !important;
+  line-height: 1 !important;
+  text-decoration: none;
+}
+
+.setup-wizard .setup-version-wrap a:hover {
+  opacity: 0.85;
+  filter: none !important;
+  transform: none !important;
+}
+
+/* Header card */
+.setup-wizard .mb-4.shrink-0.rounded-xl {
+  border-color: var(--setup-border) !important;
+  box-shadow:
+    0 1px 3px rgb(0 0 0 / 0.08),
+    0 4px 12px rgb(0 0 0 / 0.06) !important;
+}
+
+.setup-wizard .border-t.border-surface-100 {
+  border-color: var(--setup-border) !important;
+  padding-top: 0.75rem;
+  margin-top: 1rem;
+}
+
+.setup-wizard .border-t.border-surface-100 p {
+  color: var(--setup-text);
+  font-size: 0.9375rem;
+  font-weight: 400;
+  line-height: 1.45;
+}
+
+/* Sidebar + header cards */
+.setup-wizard .setup-stepper .rounded-xl,
+.setup-wizard .mb-4.shrink-0.rounded-xl {
+  border-radius: var(--setup-card-radius) !important;
+}
+
+/* Main panel: gray body (Datenbank area) */
+.setup-wizard .setup-main-panel {
+  background-color: var(--setup-panel-bg) !important;
+  border-color: var(--setup-border) !important;
+  box-shadow:
+    0 1px 3px rgb(0 0 0 / 0.08),
+    0 4px 12px rgb(0 0 0 / 0.06) !important;
+}
+
+.setup-wizard .setup-step-body {
+  background-color: var(--setup-panel-bg) !important;
+}
+
+.setup-wizard .setup-form-card {
+  background-color: #ffffff;
+  border: 1px solid var(--setup-border);
+  border-radius: 0.5rem;
+  padding: 1.25rem;
+}
+
+@media (min-width: 640px) {
+  .setup-wizard .setup-form-card {
+    padding: 1.5rem;
+  }
+}
+
+/* Stepper: completed = orange (not green) */
+.setup-wizard .setup-step-complete {
+  background-color: var(--setup-orange) !important;
+}
+
+.setup-wizard .setup-stepper .bg-primary-500 {
+  background-color: var(--setup-orange) !important;
+}
+
+.setup-wizard .bg-error-500 {
+  background-color: var(--setup-red) !important;
+}
+
+/* Card header on white strip */
+.setup-wizard .setup-main-panel > .shrink-0.bg-white {
+  border-bottom: 1px solid var(--setup-border);
+}
+
+.setup-wizard h2.text-lg {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--setup-text);
+}
+
+.setup-wizard h2 .text-error-500 {
+  color: var(--setup-red) !important;
+}
+
+/* Intro copy */
+.setup-wizard .text-tertiary-500 {
+  color: var(--setup-blue) !important;
+}
+
+/* Form */
+.setup-wizard label.text-sm.font-medium,
+.setup-wizard label .text-black {
+  color: var(--setup-text) !important;
+  font-weight: 500;
+}
+
+.setup-wizard label iconify-icon.text-tertiary-500 {
+  color: var(--setup-blue) !important;
+}
+
+.setup-wizard .input,
+.setup-wizard select.input,
+.setup-wizard input.input {
+  min-height: 2.5rem;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--setup-input-border) !important;
+  border-radius: var(--setup-input-radius) !important;
+  background-color: #ffffff !important;
+  color: var(--setup-text) !important;
+  font-size: 0.875rem;
+  box-shadow: none !important;
+}
+
+.setup-wizard .input:focus,
+.setup-wizard select.input:focus,
+.setup-wizard input.input:focus {
+  border-color: var(--setup-blue) !important;
+  box-shadow: 0 0 0 1px var(--setup-blue) inset !important;
+  outline: none !important;
+}
+
+.setup-wizard form.space-y-4 {
+  gap: 1.25rem;
+}
+
+.setup-wizard form .grid.gap-4 {
+  gap: 1.25rem;
+}
+
+/* Buttons */
+.setup-wizard form button[type="submit"].btn {
+  width: 100%;
+  min-height: 2.75rem;
+  border: none !important;
+  border-radius: var(--setup-btn-radius) !important;
+  background: var(--setup-blue) !important;
+  background-image: none !important;
+  color: #ffffff !important;
+  font-weight: 700;
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+.setup-wizard .setup-btn-nav {
+  min-height: 2.5rem;
+  border: none !important;
+  border-radius: var(--setup-btn-radius) !important;
+  background: var(--setup-blue) !important;
+  background-image: none !important;
+  color: #ffffff !important;
+  font-weight: 600;
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+.setup-wizard .preset-outlined-surface-500.btn,
+.setup-wizard button.preset-outlined.btn-sm {
+  background: #ffffff !important;
+  border: 1px solid var(--setup-input-border) !important;
+  color: var(--setup-text) !important;
+  background-image: none !important;
+  transform: none !important;
+}
+
+/* Footer: Schritt X von Y */
+.setup-wizard .setup-wizard-footer {
+  margin-top: auto;
+  border-top: 1px solid var(--setup-border) !important;
+  background-color: #ffffff !important;
+}
+
+.setup-wizard .setup-wizard-footer > .flex.shrink-0.items-center {
+  min-height: 4.5rem;
+  padding-top: 1rem !important;
+  padding-bottom: 1.25rem !important;
+}
+
+.setup-wizard .setup-wizard-footer .text-sm.font-medium {
+  color: var(--setup-text);
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.setup-wizard .setup-advanced-toggle {
+  color: var(--setup-blue);
+  font-weight: 500;
+}
+
+.setup-wizard .border-dashed.border-slate-200 {
+  border-color: #d1d5db !important;
+}
+
+.setup-wizard .hidden.lg\:block .text-base.font-medium {
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.setup-wizard .hidden.lg\:block .mt-1.text-sm {
+  color: var(--setup-text-muted);
+}

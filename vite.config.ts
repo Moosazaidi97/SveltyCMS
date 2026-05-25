@@ -673,7 +673,6 @@ export default defineConfig((): any => {
     },
     ssr: {
       noExternal: [
-        "@skeletonlabs/skeleton-svelte",
         "@iconify/svelte",
         "svelte-canvas",
         "svelte-dnd-action",
@@ -796,7 +795,6 @@ export default defineConfig((): any => {
         "@src/databases/cache/cache-service",
       ],
       include: [
-        "@skeletonlabs/skeleton-svelte",
         "@iconify/svelte",
         "svelte-canvas",
         "svelte-dnd-action",

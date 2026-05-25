@@ -113,7 +113,7 @@
     'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-surface-500 dark:focus-visible:ring-surface-300',
     variantClass,
     sizeClass,
-    rounded ? 'rounded-full' : 'rounded-[2px]',
+    rounded ? 'rounded-full' : 'rounded-[var(--radius-container)]',
     isDisabled && 'opacity-60 cursor-not-allowed',
     className
   )}
